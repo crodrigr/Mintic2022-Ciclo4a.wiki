@@ -1,5 +1,4 @@
-[1.1 Variables](xxxx)
-
-[1.2 Funciones](xxxx)
-
-[1.3 Metodos](xxxx)
+1. Variables
+2. Constantes
+3. Funciones
+4. Ejercicios.
