@@ -1,1 +1,0 @@
-# Pagina de inicio de proyecto de mintic. Documentación. 
